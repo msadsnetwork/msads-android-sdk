@@ -1,0 +1,11 @@
+*.asc
+*.gpg
+*.iml
+*.jks
+*.keystore
+.DS_Store
+.gradle/
+.idea/
+build/
+local.properties
+secring.*

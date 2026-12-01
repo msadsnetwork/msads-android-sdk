@@ -1,0 +1,2 @@
+-keep class com.msads.sdk.** { public *; }
+-keep class com.google.android.gms.ads.identifier.** { *; }

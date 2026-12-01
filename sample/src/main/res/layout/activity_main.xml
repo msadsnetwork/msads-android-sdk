@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Initialising…" />
+    <Button android:id="@+id/btnInterstitial" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show interstitial" />
+    <Button android:id="@+id/btnRewarded" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Watch ad for 10 coins" />
+    <Button android:id="@+id/btnDebug" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Debug panel (verification code)" />
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+    <com.msads.sdk.MSAdsBanner android:id="@+id/banner" android:layout_width="match_parent" android:layout_height="50dp" />
+</LinearLayout>
